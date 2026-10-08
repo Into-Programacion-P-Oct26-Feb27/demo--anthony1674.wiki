@@ -1,7 +1,7 @@
 ## Cuidad de nacimiento:
 * Cariamanga
 ## Cuidad de residencia:
-* Loja
+  * LOJA
 ## Coelgio :
 * Unidad Educativa Fiscomicional Santiago Fernadez Garcia 
 ## Edad: 
